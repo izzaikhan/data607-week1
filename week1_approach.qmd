@@ -1,0 +1,12 @@
+---
+title: "Week 1 Approach: Basic Loading and Transformation"
+---
+
+## Dataset Source
+The dataset used for this assignment is "311 Service Requests from 2020 to Present" from NYC Open Data.
+
+## Dataset Description
+This dataset contains records of service requests and complaints submitted by NYC residents through the 311 system. Each row represents one request and includes information such as complaint type, date, and location.
+
+## Planned Approach
+I plan to load this dataset into R and perform basic data cleaning and transformation. This will include selecting relevant variables, handling missing values, and filtering the data to focus on specific complaint types or time periods.
